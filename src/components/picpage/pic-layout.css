@@ -1,0 +1,14 @@
+.thumbnail-button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.thumbnail {
+  width: 80px;
+  opacity: 0.5;
+}
+
+.active {
+  opacity: 1;
+}

@@ -1,0 +1,20 @@
+/* Write your code here. */
+.gallery-container {
+  font-family: "Roboto";
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-image {
+  width: 100%;
+  max-width: 600px;
+}
+
+.thumbnails-container {
+  display: flex;
+  list-style-type: none;
+  padding: 0;
+}
